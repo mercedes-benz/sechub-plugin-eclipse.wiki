@@ -1,4 +1,4 @@
-# What to do?
+# How can I use a report from SecHub in the eclispe plugin?
 1. Install the plugin and restart your eclipse IDE
 2. Open View "SecHub Report"
 3. Import a downloaded SecHub JSON report
