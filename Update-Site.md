@@ -1,0 +1,1 @@
+We currently use github as eclipse update site
