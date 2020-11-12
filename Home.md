@@ -2,8 +2,14 @@
 
 This is an eclipse plugin for [SecHub](https://github.com/daimler/sechub). 
 
+# Views
+- "SecHub Report" view: shows complete report with all entries (provides also import possibilities)
+- "SecHub Call hierarchy" : shows complete call hierarchy for your a finding, double clicked in report view
+
 # Features
 - Import existing SecHub job reports and show results and call stacks inside IDE
+    - Either do this by import wizard
+    - Or just drag and drop an existing SecHub JSON report to the table inside the Report View.
 
 
 # Installation
